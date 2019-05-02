@@ -1,1 +1,1 @@
-If you'd like to contribute to this wiki or provide feedback, please [submit an issue](https://github.com/GSA/piv-conformance/issues).
+This wiki is a *work in progress*. If you'd like to contribute to this wiki or provide feedback, please [submit an issue](https://github.com/GSA/piv-conformance/issues).
