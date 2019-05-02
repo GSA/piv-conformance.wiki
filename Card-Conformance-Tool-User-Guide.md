@@ -1,5 +1,3 @@
-# Card Conformance Tool User Guide
-
 You can use the Card Conformance Tool (CCT) to verify that your PIV cards conform to the PIV data model per current releases of FIPS 201 and associated publications. This user guide provides step-by-step instructions to help you do the following:
 
 * Ensure you have the proper prerequisites to run the tool.
