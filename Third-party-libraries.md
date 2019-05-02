@@ -1,4 +1,4 @@
-The Card Conformance Tool (CCT) uses the following third-party libraries:
+The Card Conformance Tool uses the following third-party libraries:
 
 * [Eclipse Rich Client Platform (RCP)](https://wiki.eclipse.org/Rich_Client_Platform)
     * Runtime
