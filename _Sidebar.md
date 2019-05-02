@@ -4,7 +4,7 @@
 * [External interfaces](https://github.com/GSA/piv-conformance/wiki/External-interfaces)
 * [Internal interfaces](https://github.com/GSA/piv-conformance/wiki/Internal-interfaces)
 * [Third-party components](https://github.com/GSA/piv-conformance/wiki/Third-party-components)
-* Source Tree Layout
+* [Directory layout](https://github.com/GSA/piv-conformance/wiki/Directory-layout)
 
 ### [User guide](https://github.com/GSA/piv-conformance/wiki/User-Guide)
 * [Prerequisites](https://github.com/GSA/piv-conformance/wiki/Prerequisites)
