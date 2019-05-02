@@ -14,3 +14,4 @@
 * [How to view test results](https://github.com/GSA/piv-conformance/wiki/View-test-results)
 
 ### [Reference materials](https://github.com/GSA/piv-conformance/wiki/Reference-materials)
+* Build the CCT from GitHub
