@@ -1,6 +1,8 @@
-## Before you begin
+The steps on this page describe how to verify the authenticity of your copy of the Card Conformance Tool (CCT).
 
-For the following procedures, replace any instance of **[PATH\\]** with the file path to your copy of the Card Conformance Tool (CCT).
+# Before you begin
+
+For the following procedures, replace any instance of **[PATH\\]** with the file path to your copy of the CCT.
 
 Ensure that the file path to your copy of the CCT does not contain any spaces.
 
