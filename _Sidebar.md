@@ -3,3 +3,4 @@
     * [Obtain a copy of the CCT](https://github.com/GSA/piv-conformance/wiki/Obtain-a-copy-of-the-CCT)
     * [Verify the CCT](https://github.com/GSA/piv-conformance/wiki/Verify-the-CCT)
     * [Run the CCT](https://github.com/GSA/piv-conformance/wiki/Run-the-CCT)
+    * [View test results](https://github.com/GSA/piv-conformance/wiki/View-test-results)
