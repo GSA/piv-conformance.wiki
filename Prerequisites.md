@@ -2,11 +2,13 @@ The Card Conformance Tool (CCT) has been tested in the following environments:
 
 * Software requirements
     * Supported operating systems
-        * macOS Sierra or later
+        * macOS Sierra 10.12 or later
         * Windows 10 or later
-        * Ubuntu
+        * Ubuntu 16.04 or later
         * CentOS
-    * Java 1.8.0_201 (Java 8) or later
+    * Java Runtime Environment (JRE) 1.8.0_201 (Java 8) or later
+
+    **Note:** some dependencies used by the CCT will require an appropriate C++ compiler if you want to change the native code. pre-built native components are available for the platforms listed above.
 * Hardware requirements
     * Smart card reader with a contact interface
     * (Optional) Smart card reader with a contactless interface
