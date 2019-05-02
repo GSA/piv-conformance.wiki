@@ -1,4 +1,4 @@
-While the tool offers both a GUI and a CLI, not all operations are available from the CLI. In particular, some test configuration operations may either require you to use the GUI or manually edit a configuration file.
+While the Card Conformance Tool (CCT) offers both a GUI and a CLI, not all operations are available from the CLI. In particular, some test configuration operations may either require you to use the GUI or manually edit a configuration file.
 
 You can use the command line interface to execute preconfigured sets of tests *headlessly*. In other words, execute tests without interacting with the GUI.
 
