@@ -11,4 +11,4 @@ The Card Conformance Tool (CCT) has been tested in the following environments:
     * Smart card reader with a contact interface
     * (Optional) Smart card reader with a contactless interface
 
-If you have successfully run the CCT using a different configuration than what is explicitly supported above, submit an issue to let us know and we'll add it to the list.
+If you have successfully run the CCT using a different configuration than what is explicitly supported above, [submit an issue](https://github.com/GSA/piv-conformance/issues) to let us know and we'll add it to the list.
