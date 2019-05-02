@@ -1,0 +1,29 @@
+The instructions on this page describe how to open and run the Card Conformance Tool (CCT).
+
+## Open the CCT
+
+1. In your file explorer, navigate to the folder that contains the CCT files.
+2. Double-click the 85b-swing-gui-all.jar file.
+
+    The **PIV Card Conformance Tool** opens.
+
+## Select a card reader
+
+1. In the **Card Reader** drop-down list, select a card reader.
+2. In the **Application PIN** box, type the PIN for the card you want to test.
+3. By default, the **Test Database** box displays the 85b_tests.db that comes packaged with the CCT.
+
+    If you want to use a different card test database, go to **File**, and then select **Open Database** to select another database.
+
+## Insert card
+
+1. Insert the card you want to test in the card reader that you selected in step 1 of the **Select a card reader** section.
+2. Click **Refresh Readers**.
+
+    The **Reader Status** box displays some identifying information about the card.
+
+## Execute test
+
+1. Click **Verify PIN and Execute Tests**.
+
+    The CCT begins running the tests specified by the test database. You can follow along with the tests that have passed or failed in the *test tree* in the left pane.
