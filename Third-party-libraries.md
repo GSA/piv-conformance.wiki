@@ -5,7 +5,7 @@ The Card Conformance Tool uses the following third-party libraries:
     * Standard Widget Toolkit (SWT)
     * JFace
     * Workbench
-* [JUnit](https://junit.org/junit5/)
+* **[JUnit](https://junit.org/junit5/)** - a testing framework for Java.
 * [Apache Commons Libraries](https://commons.apache.org/)
     * CLI
     * Codec
