@@ -2,7 +2,7 @@ While the Card Conformance Tool (CCT) offers both a graphical user interface (GU
 
 You can use the CLI to execute preconfigured sets of tests *headlessly*. In other words, you can execute tests without interacting with the GUI.
 
-## GUI
+## Graphical User Interface (GUI)
 
 The CCT GUI resembles an Integrated Development Environment (IDE) used for software development. The GUI provides functions for creating and editing Card Conformance Test Set (CCTS) documents. These documents contain the following:
 
@@ -24,7 +24,7 @@ You can use the GUI to perform the following tasks:
 * Configure logging settings for both GUI tool operation and test execution
 * Execute tests with a progress display
 
-## CLI
+## Command Line Interface (CLI)
 The CCT command line executes tests in an existing CCTS document, as configured by the CCT GUI. You can use the CLI to configure logging settings using textual properties files (which may be prepared in the GUI) and store the results of the test runs either in the CCTS document or in a copy of the CCTS document, as determined by arguments supplied on the command line.
 
 The CLI also offers the ability to export test reports from test runs within a CCTS document.
