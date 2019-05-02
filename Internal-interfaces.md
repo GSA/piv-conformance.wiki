@@ -1,4 +1,4 @@
-This section describes the decomposition of the CCT into components and characterizes the interfaces between them.
+This section separates the CCT into components and characterizes the interfaces between them.
 
 ## CCT Library
 The Card Conformance Tool Library (CCTL) exposes the functionality exercised by both the GUI and the CLI, including the following interfaces:
@@ -22,11 +22,11 @@ interface TestCase {
 }
 ```
 
-Specific test case classes will implement this interface. To manipulate parameters, the GUI will instantiate the test case class, call `getDefaultParameters()`, and show a UI to edit any configurable values returned.
+Specific test case classes implement this interface. To manipulate parameters, the GUI instantiates the test case class, calls `getDefaultParameters()`, and shows a UI to edit any returned configurable values.
 
-To serialize a test case, the GUI will supply the edited map of parameters back to the CCTL along with the class name, and the CCTL will write this to the SQLite database.
+To serialize a test case, the GUI supplies the edited map of parameters back to the CCTL along with the class name, and the CCTL writes this to the SQLite database.
 
-To execute a test case, either the GUI or the command line test runner will use a utility function within the CCTL to deserialize the test case and instantiate it. Then it will call `setup()`, `run()` and `teardown()` in that order before serializing the returned `TestResult` to the database.
+To execute a test case, either the GUI or the command line test runner uses a utility function within the CCTL to deserialize the test case and instantiate it. Then it calls `setup()`, `run()` and `teardown()` in that order before serializing the returned `TestResult` to the database.
 
 ### TestResult interface
 ```java
