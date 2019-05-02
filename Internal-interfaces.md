@@ -1,11 +1,11 @@
-This section separates the CCT into components and characterizes the interfaces between them.
+This section separates the Card Conformance Tool (CCT) into components and characterizes the interfaces between them.
 
 ## CCT Library
-The Card Conformance Tool Library (CCTL) exposes the functionality exercised by both the GUI and the CLI, including the following interfaces:
+The Card Conformance Tool Library (CCTL) exposes the functionality exercised by both the graphical user interface (GUI) and the command line interface (CLI), including the following interfaces:
 
 * Test Case Manipulation - instantiate and configure `TestCase` objects
 * Test Case Execution - set up, execute, and tear down one or a series of `TestCase` objects, returning a `TestResult` object
-* Test Case Serialization - write a `TestCase` object to a CCTS document
+* Test Case Serialization - write a `TestCase` object to a Card Conformance Test Set (CCTS) document
 * Test Result Serialization - write a `TestResult` object to a CCTS document
 * Report Generation
 
@@ -22,7 +22,7 @@ interface TestCase {
 }
 ```
 
-Specific test case classes implement this interface. To manipulate parameters, the GUI instantiates the test case class, calls `getDefaultParameters()`, and shows a UI to edit any returned configurable values.
+Specific test case classes implement this interface. To manipulate parameters, the GUI instantiates the test case class, calls `getDefaultParameters()`, and shows a user interface (UI) to edit any returned configurable values.
 
 To serialize a test case, the GUI supplies the edited map of parameters back to the CCTL along with the class name, and the CCTL writes this to the SQLite database.
 
@@ -36,7 +36,7 @@ interface TestResult {
 }
 ```
 
-Test execution results in a TestResult object that you can serialize back to the database. This includes a Boolean result and a human-readable message that may provide additional information about the test. The test runner (GUI or command line) stores this in the database with a reference back to the `TestCase` instance that produced it using a utility function exposed in the CCTL. The tool stores groups of test results that correspond to a test run.
+Test execution results in a TestResult object that you can serialize back to the database. This includes a Boolean result and a human-readable message that may provide additional information about the test. The test runner (GUI or CLI) stores this in the database with a reference back to the `TestCase` instance that produced it using a utility function exposed in the CCTL. The tool stores groups of test results that correspond to a test run.
 
 ### Report generation
 The CCTL exposes a utility function that can generate an HTML report for one or more test runs based on results stored by the runner.
@@ -45,7 +45,7 @@ The CCTL exposes a utility function that can generate an HTML report for one or 
 Most test cases log information at different levels during setup, execution, and teardown. The CCTL provides an interface for either the GUI or CommandLineRunner to configure the verbosity and disposition of these log events using an slf4j configuration file. By using slf4j rather than using log4j directly, specific details of log disposition can be more easily distinguished between the GUI and the CLI.
 
 ## Subcomponents
-While the CCTL provides the interfaces used by the two front-ends, most of the implementation of these interfaces is delegated to subcomponents. This serves to ease implementation of a more diverse set of test cases, and allows reuse of the smart card interface in other test tools.
+While the CCTL provides the interfaces used by the two front-ends, most of the implementation of these interfaces is delegated to subcomponents. This serves to ease implementation of a more diverse set of test cases and allows reuse of the smart card interface in other test tools.
 
 ### Test Logging Library
 
