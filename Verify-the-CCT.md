@@ -4,7 +4,9 @@ The steps on this page describe how to verify the authenticity of your copy of t
 
 For the following procedures, replace any instance of **[PATH\\]** with the file path to your copy of the CCT. Ensure that the file path to your copy of the CCT does not contain any spaces.
 
-The expected SHA256 sum is: ```10dd4d0e08f4259d2fe2424f889d1a986fb7018456215f984f4314c4e11ed4c6```
+When you run any of the commands on this page, the expected SHA256 sum is:
+
+```10dd4d0e08f4259d2fe2424f889d1a986fb7018456215f984f4314c4e11ed4c6```
 
 ## Verify with Microsoft Command Prompt via Certutil or OpenSSL
 
