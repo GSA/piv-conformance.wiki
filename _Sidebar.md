@@ -1,8 +1,4 @@
-<ul>
-  <li>Top level page
-    <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
-    </ul>
-  </li>
-</ul>
+* [User Guide]({{site.baseurl}}/wiki/User-Guide/)
+    * Subpage1
+    * Subpage2
+    * Subpage3
