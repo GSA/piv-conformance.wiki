@@ -5,9 +5,9 @@
 
 ### [User guide](https://github.com/GSA/piv-conformance/wiki/User-Guide)
 * [Prerequisites](https://github.com/GSA/piv-conformance/wiki/Prerequisites)
-* [Obtain a copy of the CCT](https://github.com/GSA/piv-conformance/wiki/Obtain-a-copy-of-the-CCT)
-* [Verify the CCT](https://github.com/GSA/piv-conformance/wiki/Verify-the-CCT)
-* [Run the CCT](https://github.com/GSA/piv-conformance/wiki/Run-the-CCT)
-* [View test results](https://github.com/GSA/piv-conformance/wiki/View-test-results)
+* [How to obtain a copy of the CCT](https://github.com/GSA/piv-conformance/wiki/Obtain-a-copy-of-the-CCT)
+* [How to verify the CCT](https://github.com/GSA/piv-conformance/wiki/Verify-the-CCT)
+* [How to run the CCT](https://github.com/GSA/piv-conformance/wiki/Run-the-CCT)
+* [How to view test results](https://github.com/GSA/piv-conformance/wiki/View-test-results)
 
 ### [Reference materials](https://github.com/GSA/piv-conformance/wiki/Reference-materials)
