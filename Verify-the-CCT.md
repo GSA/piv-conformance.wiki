@@ -15,15 +15,15 @@ The expected SHA256 sum is: ```10dd4d0e08f4259d2fe2424f889d1a986fb7018456215f984
 
 ### Use Microsoft command line via Certutil
 
-    ```certutil -hashfile [PATH\]85b-swing-gui-all.jar SHA256```
+```certutil -hashfile [PATH\]85b-swing-gui-all.jar SHA256```
 
 
 ### Use Microsoft command line via OpenSSL
 
-     ```openssl sha256 [PATH\]85b-swing-gui-all.jar```
+```openssl sha256 [PATH\]85b-swing-gui-all.jar```
 
 
 ### Use Microsoft PowerShell
 
-     ```Get-FileHash [PATH\]85b-swing-gui-all.jar | Format-List```
+```Get-FileHash [PATH\]85b-swing-gui-all.jar | Format-List```
 
