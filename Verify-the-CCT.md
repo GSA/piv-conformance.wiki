@@ -1,24 +1,29 @@
-**Note:** For the following procedures, replace any instance of *[PATH\]* with the file path to your copy of the Card Conformance Tool (CCT).
+## Before you begin
+
+For the following procedures, replace any instance of **[PATH\\]** with the file path to your copy of the Card Conformance Tool (CCT).
+
+Ensure that the file path to your copy of the CCT does not contain any spaces.
 
 The expected SHA256 sum is: ```10dd4d0e08f4259d2fe2424f889d1a986fb7018456215f984f4314c4e11ed4c6```
 
-## Use Microsoft command line via Certutil
+## Open Microsoft Command Prompt
+
 - Click **Start**, type **cmd**, and press Enter.
-- Run the following command:
+
+    The **Command Prompt** opens.
+- Run one of the following commands.
+
+### Use Microsoft command line via Certutil
 
     ```certutil -hashfile [PATH\]85b-swing-gui-all.jar SHA256```
 
 
-## Use Microsoft command line via OpenSSL
-- Click **Start**, type **cmd**, and press Enter.
-- Run the following command:
+### Use Microsoft command line via OpenSSL
 
      ```openssl sha256 [PATH\]85b-swing-gui-all.jar```
 
 
-## Use Microsoft PowerShell
-- Click **Start**, type **cmd**, and press Enter.
-- Run the following command:
+### Use Microsoft PowerShell
 
      ```Get-FileHash [PATH\]85b-swing-gui-all.jar | Format-List```
 
