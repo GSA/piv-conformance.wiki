@@ -1,6 +1,6 @@
 **Note:** For the following procedures, replace any instance of *[PATH\]* with the file path to your copy of the Card Conformance Tool (CCT).
 
-The expected SHA256 sum is: 10dd4d0e08f4259d2fe2424f889d1a986fb7018456215f984f4314c4e11ed4c6
+The expected SHA256 sum is: ```10dd4d0e08f4259d2fe2424f889d1a986fb7018456215f984f4314c4e11ed4c6```
 
 ## Use Microsoft command line via Certutil
 - Click **Start**, type **cmd**, and press Enter.
