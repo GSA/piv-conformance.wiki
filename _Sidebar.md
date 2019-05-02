@@ -3,7 +3,7 @@
 ### [About the CCT](https://github.com/GSA/piv-conformance/wiki/About-the-CCT)
 * [External interfaces](https://github.com/GSA/piv-conformance/wiki/External-interfaces)
 * [Internal interfaces](https://github.com/GSA/piv-conformance/wiki/Internal-interfaces)
-* [Third-party components](https://github.com/GSA/piv-conformance/wiki/Third-party-components)
+* [Third-party libraries](https://github.com/GSA/piv-conformance/wiki/Third-party-libraries)
 * [Directory layout](https://github.com/GSA/piv-conformance/wiki/Directory-layout)
 
 ### [User guide](https://github.com/GSA/piv-conformance/wiki/User-Guide)
