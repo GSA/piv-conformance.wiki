@@ -1,14 +1,12 @@
-The steps on this page describe how to verify the authenticity of your copy of the Card Conformance Tool (CCT).
-
 ## Before you begin
 
-For the following procedures, replace any instance of **[PATH\\]** with the file path to your copy of the CCT.
+The steps on this page describe how to verify the authenticity of your copy of the Card Conformance Tool (CCT).
 
-Ensure that the file path to your copy of the CCT does not contain any spaces.
+For the following procedures, replace any instance of **[PATH\\]** with the file path to your copy of the CCT. Ensure that the file path to your copy of the CCT does not contain any spaces.
 
 The expected SHA256 sum is: ```10dd4d0e08f4259d2fe2424f889d1a986fb7018456215f984f4314c4e11ed4c6```
 
-## Microsoft Command Prompt via Certutil or OpenSSL
+## Verify with Microsoft Command Prompt via Certutil or OpenSSL
 
 * Click **Start**, type **cmd**, and press Enter.
 
@@ -21,7 +19,7 @@ The expected SHA256 sum is: ```10dd4d0e08f4259d2fe2424f889d1a986fb7018456215f984
 
       ```openssl sha256 [PATH\]85b-swing-gui-all.jar```
 
-## Microsoft PowerShell
+## Verify with Microsoft PowerShell
 
 - Click **Start**, type **powershell**, and press Enter.
 
