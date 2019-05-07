@@ -160,6 +160,123 @@ C:\Users\Developer\git\piv-conformance\tools\85b-swing-gui>
 - Select the `class gov.gsa.pivconformancegui.GuiRunnerApplication` as the main class.
 - Your choice whether to stop in main. 
 - Select Arguments.  Enter `--config 85b_test_definitions_PIV_ICAM_Test_Cards.db`.
-- Apply and start debugging.
+- Apply and start hacking around in the code.
 
-This is all how it is supposed to work, although there are currently some hiccups with getting Eclipse to see the `conformancelib` project.
+#### Custom Profiles
+
+To edit or create an edited copy of a profile, you'll need access to Python which is currently used to convert Excel workbooks to SQL INSERT statements.  We then use sqlite3 to insert those statements into a sqlite3 database.
+
+Python 3.x or better is a requirement.  If you are using Cygwin, you *must* install and download the Windows version of Python and perform all Python activities from the Windows CMD prompt.  Don't try "CMD /c" from Cygwin.  It doesn't work.
+
+Scripts for both Windows (mk_db.bat) and Linux/MAC OS X (mk_db.sh) will convert the existing workbooks in ./conformancelib/testdata to sqlite3 .db files with the necessary prerequisites installed. Linux and Mac users should be sure that "python" is linked to a Python3 or greater executable.
+
+For Windows users, if you've never run this before:
+```
+cd conformancelib\testdata
+
+C:\testdata>mk_db.bat
+Collecting pip
+  Using cached https://files.pythonhosted.org/packages/5c/e0/be401c003291b56efc55aeba6a80ab790d3d4cece2778288d65323009420/pip-19.1.1-py2.py3-none-any.whl
+Installing collected packages: pip
+  Found existing installation: pip 19.0.3
+    Uninstalling pip-19.0.3:
+      Successfully uninstalled pip-19.0.3
+Could not install packages due to an EnvironmentError: [WinError 5] Access is denied: 'C:\\Temp\\pip-uninstall-s3bq9dyu\\pip.exe'
+Consider using the `--user` option or check the permissions.
+
+Collecting xlrd
+  Using cached https://files.pythonhosted.org/packages/b0/16/63576a1a001752e34bf8ea62e367997530dc553b689356b9879339cf45a4/xlrd-1.2.0-py2.py3-none-any.whl
+Installing collected packages: xlrd
+Successfully installed xlrd-1.2.0
+Collecting xlwt
+  Using cached https://files.pythonhosted.org/packages/44/48/def306413b25c3d01753603b1a222a011b8621aed27cd7f89cbc27e6b0f4/xlwt-1.3.0-py2.py3-none-any.whl
+Installing collected packages: xlwt
+Successfully installed xlwt-1.3.0
+Collecting xlsxwriter
+  Downloading https://files.pythonhosted.org/packages/3f/1c/d6d90eb4e94b32b8558296ef197445fb1faca71d747e28ee3ef56f2cfac2/XlsxWriter-1.1.8-py2.py3-none-any.whl (139kB)
+     |████████████████████████████████| 143kB 731kB/s
+Installing collected packages: xlsxwriter
+Successfully installed xlsxwriter-1.1.8
+
+(venv-xlrd) C:\testdata>
+```
+Note that the script bails out, but apparently enough is installed so that re-running the command:
+```
+C:\testdata>mk_db.bat
+Collecting pip
+  Using cached https://files.pythonhosted.org/packages/5c/e0/be401c003291b56efc55aeba6a80ab790d3d4cece2778288d65323009420/pip-19.1.1-py2.py3-none-any.whl
+Installing collected packages: pip
+  Found existing installation: pip 19.0.3
+    Uninstalling pip-19.0.3:
+      Successfully uninstalled pip-19.0.3
+Could not install packages due to an EnvironmentError: [WinError 5] Access is denied: 'C:\\Temp\\pip-uninstall-s3bq9dyu\\pip.exe'
+Consider using the `--user` option or check the permissions.
+
+Collecting xlrd
+  Using cached https://files.pythonhosted.org/packages/b0/16/63576a1a001752e34bf8ea62e367997530dc553b689356b9879339cf45a4/xlrd-1.2.0-py2.py3-none-any.whl
+Installing collected packages: xlrd
+Successfully installed xlrd-1.2.0
+Collecting xlwt
+  Using cached https://files.pythonhosted.org/packages/44/48/def306413b25c3d01753603b1a222a011b8621aed27cd7f89cbc27e6b0f4/xlwt-1.3.0-py2.py3-none-any.whl
+Installing collected packages: xlwt
+Successfully installed xlwt-1.3.0
+Collecting xlsxwriter
+  Downloading https://files.pythonhosted.org/packages/3f/1c/d6d90eb4e94b32b8558296ef197445fb1faca71d747e28ee3ef56f2cfac2/XlsxWriter-1.1.8-py2.py3-none-any.whl (139kB)
+     |████████████████████████████████| 143kB 731kB/s
+Installing collected packages: xlsxwriter
+Successfully installed xlsxwriter-1.1.8
+
+(venv-xlrd) C:\testdata>mk_db.bat
+
+"Processing 85b_test_definitions_PIV_ICAM_Test_Cards.xlsx"
+        1 file(s) copied.
+"Processing 85b_test_definitions_PIV-I_ICAM_Test_Cards.xlsx"
+        1 file(s) copied.
+"Processing 85b_test_definitions_PIV_Production_Cards.xlsx"
+        1 file(s) copied.
+"Processing 85b_test_definitions_PIV-I_Production_Cards.xlsx"
+        1 file(s) copied.
+
+(venv-xlrd) C:\testdata>
+```
+
+For Linux users, if you've never run this before:
+```
+cd conformancelib/testdata
+
+$ sh mk_db.sh
+Collecting pip
+  Downloading https://files.pythonhosted.org/packages/5c/e0/be401c003291b56efc55aeba6a80ab790d3d4cece2778288d65323009420/pip-19.1.1-py2.py3-none-any.whl (1.4MB)
+    100% |################################| 1.4MB 11.7MB/s 
+Installing collected packages: pip
+  Found existing installation: pip 10.0.1
+    Uninstalling pip-10.0.1:
+      Successfully uninstalled pip-10.0.1
+Successfully installed pip-19.1.1
+Collecting xlrd
+  Using cached https://files.pythonhosted.org/packages/b0/16/63576a1a001752e34bf8ea62e367997530dc553b689356b9879339cf45a4/xlrd-1.2.0-py2.py3-none-any.whl
+Installing collected packages: xlrd
+Successfully installed xlrd-1.2.0
+Collecting xlwt
+  Using cached https://files.pythonhosted.org/packages/44/48/def306413b25c3d01753603b1a222a011b8621aed27cd7f89cbc27e6b0f4/xlwt-1.3.0-py2.py3-none-any.whl
+Installing collected packages: xlwt
+Successfully installed xlwt-1.3.0
+Collecting xlsxwriter
+  Downloading https://files.pythonhosted.org/packages/3f/1c/d6d90eb4e94b32b8558296ef197445fb1faca71d747e28ee3ef56f2cfac2/XlsxWriter-1.1.8-py2.py3-none-any.whl (139kB)
+     |################################| 143kB 1.1MB/s 
+Installing collected packages: xlsxwriter
+Successfully installed xlsxwriter-1.1.8
+```
+Once you've run it before, it looks more like this:
+```
+$ !sh
+sh mk_db.sh
+Requirement already up-to-date: pip in ./venv-xlrd/lib/python3.6/site-packages (19.1.1)
+Requirement already satisfied: xlrd in ./venv-xlrd/lib/python3.6/site-packages (1.2.0)
+Requirement already satisfied: xlwt in ./venv-xlrd/lib/python3.6/site-packages (1.3.0)
+Requirement already satisfied: xlsxwriter in ./venv-xlrd/lib/python3.6/site-packages (1.1.8)
+Processing 85b_test_definitions_PIV_ICAM_Test_Cards...
+Processing 85b_test_definitions_PIV-I_ICAM_Test_Cards...
+Processing 85b_test_definitions_PIV_Production_Cards...
+Processing 85b_test_definitions_PIV-I_Production_Cards...
+```
