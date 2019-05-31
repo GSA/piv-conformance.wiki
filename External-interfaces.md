@@ -1,4 +1,4 @@
-While the Card Conformance Tool (CCT) offers both a graphical user interface (GUI) and a command line interface (CLI), not all operations are available from the CLI. In particular, some test configuration operations may either require you to use the GUI or manually edit a configuration file.
+While the Card Conformance Tool (CCT) offers both a graphical user interface (GUI) and a command line interface (CLI), not all operations are available from the CLI. Some test configuration operations may either require you to use the GUI or manually edit a configuration file.
 
 You can use the CLI to execute preconfigured sets of tests *headlessly*. In other words, you can execute tests without interacting with the GUI.
 
@@ -30,4 +30,4 @@ The CCT command line executes tests in an existing CCTS document, as configured 
 The CLI also offers the ability to export test reports from test runs within a CCTS document.
 
 ## CCTS Documents
-CCTS documents are SQLite 3 databases. These are intended to be manipulated using the GUI and command line interfaces, but a schema for these databases is included with the end-user documentation to facilitate manipulation using standard commercially available SQLite tooling.
+CCTS documents are SQLite 3 databases. You can manipulate these using the GUI and command line interfaces, but the end-user documentation includes a schema for these databases to facilitate manipulation using standard commercially available SQLite tooling.
