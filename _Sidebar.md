@@ -1,6 +1,6 @@
 ### [Home](https://github.com/GSA/piv-conformance/wiki)
 
-### [About the CCT](https://github.com/GSA/piv-conformance/wiki/About-the-CCT)
+### [High Level Design](https://github.com/GSA/piv-conformance/wiki/High-Level-Design)
 * [External interfaces](https://github.com/GSA/piv-conformance/wiki/External-interfaces)
 * [Internal interfaces](https://github.com/GSA/piv-conformance/wiki/Internal-interfaces)
 * [Third-party libraries](https://github.com/GSA/piv-conformance/wiki/Third-party-libraries)
