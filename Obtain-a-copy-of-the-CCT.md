@@ -3,5 +3,7 @@
     By default, the **Code** tab appears.
 2. Near the top of the **Code** tab, click **# releases**.
 
-    ((screenshot of this page))
-3. *whatever the rest of these steps are*
+    The **Releases** section appears. By default, the latest release is the first in the list.
+3. In the **Assets** drop-down for the latest release, click **FIPS-201-Card-Conformance-Tool-*datestamp*.zip**.
+
+    The zip file begins downloading.
