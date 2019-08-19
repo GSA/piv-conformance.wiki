@@ -3,17 +3,16 @@ The instructions on this page describe how to open and run the Card Conformance 
 ## Open the CCT
 
 1. In your file explorer, navigate to the folder that contains the CCT files.
-2. Double-click the 85b-swing-gui-all.jar file.
+2. Open the **bin** folder.
+3. Double-click the FIPS-201-Card-Conformance-Tool.bat file.
 
-    The **PIV Card Conformance Tool** opens.
+    The **FIPS 201 Card Conformance Tool** opens.
 
 ## Select a card reader
 
 1. In the **Card Reader** drop-down list, select a card reader.
 2. In the **Application PIN** box, type the PIN for the card you want to test.
-3. By default, the **Test Database** box displays the 85b_tests.db that comes packaged with the CCT.
-
-    If you want to use a different card test database, go to **File**, and then select **Open Database** to select another database.
+3. In the top navigation bar, click the **PIV** or **PIV-I** button, depending on the type of card you want to test.
 
 ## Insert card
 
