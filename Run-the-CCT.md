@@ -8,7 +8,7 @@ The instructions on this page describe how to open and run the Card Conformance 
 
     The **FIPS 201 Card Conformance Tool** opens.
 
-## Select a card reader
+## Select a card reader and test database
 
 1. In the **Card Reader** drop-down list, select a card reader.
 2. In the **Application PIN** box, type the PIN for the card you want to test.
