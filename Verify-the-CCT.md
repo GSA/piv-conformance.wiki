@@ -6,7 +6,7 @@ For the following procedures, replace any instance of **[PATH\\]** with the file
 
 When you run any of the commands on this page, the expected SHA256 sum is:
 
-```10dd4d0e08f4259d2fe2424f889d1a986fb7018456215f984f4314c4e11ed4c6```
+```8d61a76e51fe54b7822a790362d50aedab08c1b0180b112f10dd6f6d597c4509```
 
 ## Verify with Microsoft Command Prompt via Certutil or OpenSSL
 
@@ -16,10 +16,10 @@ When you run any of the commands on this page, the expected SHA256 sum is:
 * Run one of the following commands:
     * Certutil
     
-      ```certutil -hashfile [PATH\]85b-swing-gui-all.jar SHA256```
+      ```certutil -hashfile [PATH\]FIPS-201-Card-Conformance-Tool.jar SHA256```
     * OpenSSL
 
-      ```openssl sha256 [PATH\]85b-swing-gui-all.jar```
+      ```openssl sha256 [PATH\]FIPS-201-Card-Conformance-Tool.jar```
 
 ## Verify with Microsoft PowerShell
 
@@ -28,5 +28,5 @@ When you run any of the commands on this page, the expected SHA256 sum is:
     **Windows PowerShell** opens.
 - Run the following command:
     
-    ```Get-FileHash [PATH\]85b-swing-gui-all.jar | Format-List```
+    ```Get-FileHash [PATH\]FIPS-201-Card-Conformance-Tool.jar | Format-List```
 
