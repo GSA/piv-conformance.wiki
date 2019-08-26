@@ -6,9 +6,9 @@ After you [run the Card Conformance Tool (CCT)](https://github.com/GSA/piv-confo
     The results appear in a new tab in your default browser.
 
 ## View CSV results in a spreadsheet
-1. In your file explorer, navigate to the folder that contains the CCT files.
+Each time you run the CCT, the tool generates a new conformance_results.csv file with your test log.
 
-    Each time you run the CCT, the tool writes the new results to conformance_resultsYYMMDDHHMMSS.csv.
-2. Double-click the results file.
+1. In your file explorer, navigate to the folder that contains the CCT files.
+2. In the **bin\logs\conformancelog** folder, open the **conformance_results.csv** file.
 
     The results open in your default spreadsheet software, like Microsoft Excel.
