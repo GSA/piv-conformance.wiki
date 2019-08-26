@@ -4,7 +4,7 @@ The instructions on this page describe how to open and run the Card Conformance 
 
 1. In your file explorer, navigate to the folder that contains the CCT files.
 2. Open the **bin** folder.
-3. Double-click the FIPS-201-Card-Conformance-Tool.bat file.
+3. Double-click the **FIPS-201-Card-Conformance-Tool.bat** file.
 
     The **FIPS 201 Card Conformance Tool** opens.
 
