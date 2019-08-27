@@ -7,3 +7,5 @@
 3. In the **Assets** drop-down for the latest release, click **FIPS-201-Card-Conformance-Tool-*datestamp*.zip**.
 
     The zip file begins downloading.
+
+Next, [verify your copy](https://github.com/GSA/piv-conformance/wiki/Verify-the-CCT) of the CCT.
