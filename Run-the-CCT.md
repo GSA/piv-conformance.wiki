@@ -26,3 +26,5 @@ The instructions on this page describe how to open and run the Card Conformance 
 1. Click **Verify PIN and Execute Tests**.
 
     The CCT begins running the tests specified by the test database. You can follow along with the tests that have passed or failed in the *test tree* in the left pane.
+
+Now you can [view your test results](https://github.com/GSA/piv-conformance/wiki/View-test-results).
