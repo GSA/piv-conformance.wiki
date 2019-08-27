@@ -1,6 +1,6 @@
 **Note:** These instructions are applicable to Windows environments.
 
-##### Java
+## Java
 
 - Uninstall all instances of Java.
 - Remove all environment variables: `JAVA_HOME`, `JAVA_BIN`, `JAVA_LIB`.
@@ -9,10 +9,10 @@
 - Set your `JAVA_HOME` to the new JDK installation directory.  Add a `JAVA_BIN` set to `%JAVA_HOME%\bin` and `JAVA_HOME` set to `%JAVA_HOME%\lib`.
 - Get a command window and test with `javac -version` and `java -version`.
 
-##### Cygwin (recommended for Windows users)
+## Cygwin (recommended for Windows users)
 - Install Cygwin from `https://cygwin.com`.
 
-##### Git (optional)
+## Git (optional)
 
 - Install Git from `https://github.com/git-for-windows/git/releases/download/v2.21.0.windows.1/Git-2.21.0-64-bit.exe`.
 - Ensure that the directory containing git.exe is in your PATH environment 
@@ -31,7 +31,7 @@
 - `sh doit.sh`
 - If you don't have Cygwin, simply execute the `gradlew` commands in `doit.sh` in the same order.
 
-##### Eclipse (EGit automagically built-in)
+## Eclipse (EGit automagically built-in)
 
 - Download the Eclipse desktop for Java (version 2019-03 for Win 64 is fine)
 - Accept all licenses during installation and take all defaults.
@@ -162,7 +162,7 @@ C:\Users\Developer\git\piv-conformance\tools\85b-swing-gui>
 - Select Arguments.  Enter `--config 85b_test_definitions_PIV_ICAM_Test_Cards.db`.
 - Apply and start hacking around in the code.
 
-#### Custom Profiles
+## Custom Profiles
 
 To edit or create an edited copy of a profile, you'll need access to Python which is currently used to convert Excel workbooks to SQL INSERT statements.  We then use sqlite3 to insert those statements into a sqlite3 database.
 
