@@ -1,4 +1,4 @@
-Welcome to the piv-conformance wiki! This wiki is your resource for information about the Card Conformance Tool (CCT).
+Welcome to the piv-conformance wiki! This wiki is your resource for information about the FIPS 201 Card Conformance Tool (CCT).
 
 The purpose of the CCT is to validate that commercially available Personal Identity Verification (PIV) and PIV-interoperable smart cards comply with current relevant standards. The CCT safely tests a variety of cards on a variety of platforms.
 
