@@ -6,7 +6,7 @@ For the following procedures, replace any instance of **[PATH\\]** with the file
 
 When you run any of the commands on this page, the expected SHA256 sum is:
 
-```8d61a76e51fe54b7822a790362d50aedab08c1b0180b112f10dd6f6d597c4509```
+```d0035c281fb36d73e7229e67c472d6d0626f5479092acee6f0100e147000f657```
 
 ## Verify with Microsoft Command Prompt via Certutil or OpenSSL
 
