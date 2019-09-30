@@ -1,10 +1,5 @@
 The Card Conformance Tool uses the following third-party libraries:
 
-* [Eclipse Rich Client Platform (RCP)](https://wiki.eclipse.org/Rich_Client_Platform)
-    * Runtime
-    * Standard Widget Toolkit (SWT)
-    * JFace
-    * Workbench
 * **[JUnit](https://junit.org/junit5/)** - a testing framework for Java.
 * [Apache Commons Libraries](https://commons.apache.org/)
     * CLI
