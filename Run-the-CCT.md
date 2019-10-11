@@ -1,5 +1,9 @@
 The instructions on this page describe how to open and run the Card Conformance Tool (CCT).
 
+## Before you begin
+
+If your card certificates assert different policy object identifiers (OIDs) than the ones the CCT tests, click **Edit** > **Override test OIDs**.
+
 ## Open the CCT
 
 1. In your file explorer, navigate to the folder that contains the CCT files.
