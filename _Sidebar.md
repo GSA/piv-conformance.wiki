@@ -1,7 +1,7 @@
 ### [Home](https://github.com/GSA/piv-conformance/wiki)
 
 ### [High Level Design](https://github.com/GSA/piv-conformance/wiki/High-Level-Design)
-* [Platform Support](https://github.com/GSA/piv-conformance/wiki/Platform-Support)
+* [Supported Platforms](https://github.com/GSA/piv-conformance/wiki/Supported-Platforms)
 * [External interfaces](https://github.com/GSA/piv-conformance/wiki/External-interfaces)
 * [Internal interfaces](https://github.com/GSA/piv-conformance/wiki/Internal-interfaces)
 * [Third-party libraries](https://github.com/GSA/piv-conformance/wiki/Third-party-libraries)
