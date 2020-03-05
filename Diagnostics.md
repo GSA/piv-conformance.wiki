@@ -24,4 +24,4 @@ The next step is to extract the contents of the tag (53) and decode the TLVs. It
 
 3019d4e739da739ced39ce739da1685899084210cdb9c84210c3e133093030303030303030303410508ab11fbd52403eaf0fe29c127bc36335083230313931313037**3d00**3e820...
 
-Other errors may not be as simple to track down, but the 85b-swing-log is the one file that contains the test cases and the container contents.  If you need to check the APDUs set to the card, change to the **apdu** directory and locate the corresponding log file for the run.  Note that once a container has been read, it's generally never read again during a particular run. The contents are stored in memory for quicker access and less stress on the card.
+Other errors may not be as simple to track down, but the 85b-swing-log is the one file that contains the test cases and the container contents.  If you need to check the APDUs sent to the card, change to the **apdu** directory and locate the corresponding log file for the run.  Note that once a container has been read, it's generally never read again during a particular run. The contents are stored in memory for quicker access and less stress on the card.
