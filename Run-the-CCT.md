@@ -6,7 +6,7 @@ If your card certificates assert different policy object identifiers (OIDs) than
 
 ## Open the CCT
 
-1. In your file explorer, navigate to the folder that contains the CCT files. Downloaded the latest release .zip file from Github, extract it and drill into the **FIPS-201-Card-Conformance-Tool-YYYYMMDDhhmm\fips201-cct** folder.
+1. Downloaded the latest release .zip file from Github, extract it and use your system's File Explorer to navigate to the **FIPS-201-Card-Conformance-Tool-YYYYMMDDhhmm\fips201-cct** folder.
 2. Double-click the **FIPS-201-Card-Conformance-Tool.jar** file.
 
     The **FIPS 201 Card Conformance Tool** opens.
