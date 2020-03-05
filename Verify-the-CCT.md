@@ -1,12 +1,8 @@
 ## Before you begin
 
-The steps on this page describe how to verify the authenticity of your copy of the Card Conformance Tool (CCT).
+The steps on this page describe how to verify the authenticity of your copy of the Card Conformance Tool (CCT). Download the latest release by selecting the Latest release .zip file link at [https://github.com/GSA/piv-conformance/releases](https://github.com/GSA/piv-conformance/releases).  Note that the release comment includes the SHA-256 hash of the zip file.  When you run any of the commands described below, the expected SHA256 sum should match the SHA-256 hash in the release comment.
 
 For the following procedures, replace any instance of **[PATH\\]** with the file path to your copy of the CCT. Ensure that the file path to your copy of the CCT does not contain any spaces.
-
-When you run any of the commands on this page, the expected SHA256 sum is:
-
-```d0035c281fb36d73e7229e67c472d6d0626f5479092acee6f0100e147000f657```
 
 ## Verify with Microsoft Command Prompt via Certutil or OpenSSL
 
