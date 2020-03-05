@@ -12,6 +12,7 @@
 * [How to verify the CCT](https://github.com/GSA/piv-conformance/wiki/Verify-the-CCT)
 * [How to run the CCT](https://github.com/GSA/piv-conformance/wiki/Run-the-CCT)
 * [How to view test results](https://github.com/GSA/piv-conformance/wiki/View-test-results)
+* [Diagnostics](https://github.com/GSA/piv-conformance/wiki/Diagnostics)
 
 ### [Reference](https://github.com/GSA/piv-conformance/wiki/Reference)
 * [Build the CCT from GitHub](https://github.com/GSA/piv-conformance/wiki/Build-the-CCT-from-GitHub)
