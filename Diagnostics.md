@@ -20,7 +20,7 @@ Below is an example of a failed test case 8.2.2.12 in the 85b-swing-log:
 2020-03-05 13:28:16,827 ERROR [Thread-3] g.g.p.GuiTestListener [GuiTestListener.java:118] Caused by:
 org.opentest4j.AssertionFailedError: Tag 0x3E preceded by invalid tag ==> expected: <true> but was: <false>
 ```
-The next step is to extract the contents of the tag (53) and decode the TLVs. It can be seen that a 0x3d tag with a length of zero exists here:
+The next step is to extract the contents of the appropriate container and decode the TLVs. It can be seen that a 0x3d tag with a length of zero exists in the CHUID container here:
 
 3019d4e739da739ced39ce739da1685899084210cdb9c84210c3e133093030303030303030303410508ab11fbd52403eaf0fe29c127bc36335083230313931313037**3d00**3e820...
 
