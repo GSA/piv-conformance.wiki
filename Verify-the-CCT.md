@@ -4,6 +4,8 @@ The steps on this page describe how to verify the authenticity of your copy of t
 
 For the following procedures, replace any instance of **[PathToJarFile]** with the file path to your copy of the CCT, omitting the brackets. If the file path to your copy of the CCT contains spaces, you must enclose [PathToJarFile] with quotation marks ("), for instance "C:\Program Files\CCT\".  The distribution .zip file name includes a timestamp of the year, month, day, hour, and minute that the file was built, denoted by **[YYYYMMDDhhmm]**.
 
+**Helpful hint:** Navigate to the folder/directory where the .zip file exists and [PathToJarFile] will be simply FIPS-201-Card-Conformance-Tool-[YYYYMMDDhhmm].
+
 ## Verify with Microsoft Command Prompt via Certutil or OpenSSL
 
 * Click **Start**, type **cmd**, and press Enter.
