@@ -1,9 +1,5 @@
 The instructions on this page describe how to open and run the Card Conformance Tool (CCT).
 
-## Before you begin
-
-If your card certificates assert different policy object identifiers (OIDs) than the ones the CCT tests, click **Edit** > **Override test OIDs**.
-
 ## Open the CCT
 
 1. Downloaded the latest release .zip file from Github, extract it and use your system's File Explorer to navigate to the **FIPS-201-Card-Conformance-Tool-YYYYMMDDhhmm\fips201-cct** folder.
