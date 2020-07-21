@@ -1,7 +1,7 @@
 1. Navigate to the [GSA/piv-conformance](https://github.com/GSA/piv-conformance) GitHub repository.
 
     By default, the **Code** tab appears.
-2. On the right hand navigation, click **# releases**.
+2. On the right hand navigation, click **Releases**.
 
     The **Releases** section appears. By default, the latest release is the first in the list.
 3. In the **Assets** drop-down for the latest release, click **FIPS-201-Card-Conformance-Tool-*datestamp*.zip**.
