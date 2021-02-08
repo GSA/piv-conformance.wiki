@@ -81,8 +81,8 @@ BUILD SUCCESSFUL in 8s
 C:\Users\Developer\git\piv-conformance\cardlib>gradlew eclipse
 
 > Configure project :
-target java version: 1.8
-source java version: 1.8
+target java version: 11
+source java version: 11
 Runtime dependencies:
 
 BUILD SUCCESSFUL in 2s
