@@ -1,9 +1,9 @@
 The instructions on this page describe how to open and run the Card Conformance Tool (CCT).
 
-## Open the CCT
+## Run the wrapper script
 
-1. Downloaded the latest release .zip file from Github, extract it and use your system's File Explorer to navigate to the **FIPS-201-Card-Conformance-Tool-YYYYMMDDhhmm\fips201-cct** folder.
-2. Double-click the **FIPS-201-Card-Conformance-Tool.jar** file.
+1. Downloaded the latest release .zip file from GihHub, extract it and use your system's File Explorer to navigate to the **FIPS-201-Card-Conformance-Tool-YYYYMMDDhhmm** folder.
+2. Double-click the **run.bat** or **run.sh** file depending on whether you're running Windows or a Linux/Unix variant.
 
     The **FIPS 201 Card Conformance Tool** opens.
 
