@@ -2,9 +2,8 @@
 
 ## Java
 
-- Uninstall all instances of Java.
 - Remove all environment variables: `JAVA_HOME`, `JAVA_BIN`, `JAVA_LIB`.
-- Install JDK 1.8_0_201.  Note where it's installed (probably `C:\Program Files\Java\jdk1.8_0_201` on Windows).
+- Install the latest Java Runtime.  Note where it's installed (probably `C:\Program Files\Java\jre*` or `C:\Program Files\Java\jdk*` on Windows).
 - Check your `PATH` variable and clean out any old Java remnants and ensure that it includes the new Java version's `bin` directory.
 - Set your `JAVA_HOME` to the new JDK installation directory.  Add a `JAVA_BIN` set to `%JAVA_HOME%\bin` and `JAVA_HOME` set to `%JAVA_HOME%\lib`.
 - Get a command window and test with `javac -version` and `java -version`.
@@ -31,17 +30,25 @@
 - `sh doit.sh`
 - If you don't have Cygwin, simply execute the `gradlew` commands in `doit.sh` in the same order.
 
+## JetBrains IntelliJ IDEA
+- Download JetBrains' IntelliJ IDEA
+- Start IDEA
+- Click the Get from VCS button to start the process of importing the project from GitHub
+- Select the Repository URL option and enter https://github.com/GSA/piv-conformance.git and choose a local directory in which to clone the remote repo.
+- Click the Clone button.
+- After a few moments, 
+
 ## Eclipse (EGit automagically built-in)
 
-- Download the Eclipse desktop for Java (version 2019-03 for Win 64 is fine)
+- Download the Eclipse desktop for Java (version 2020-03 for Win 64 is fine)
 - Accept all licenses during installation and take all defaults.
 - Accept the default workspace (probably eclipse-workspace) when you load it.
 - Now, if you installed Git and pulled in a clone of the repo, you can import the project from Git by selecting your `~/git/piv-conformance` directory (or folder).
-- If you didn't, then you give up some autonomy as to where your repos will be created.  On my system, I want my Git repos to live in `Documents\GitRepos` so that I can just back up Documents and not have to hunt all over the system for places that need to be backed up.  Eclipse will usually allow you to override it, but if you don't watch what you're doing, it'll want to put it in the `eclipse-workspace` directory.  If you are okay with that, then continue forward.
+- If you didn't, then you give up some autonomy as to where your repos will be created.  On my system, I want my Git repos to live in `Documents/GitRepos` so that I can just back up Documents and not have to hunt all over the system for places that need to be backed up.  Eclipse will usually allow you to override it, but if you don't watch what you're doing, it'll want to put it in the `eclipse-workspace` directory.  If you are okay with that, then continue forward.
 - Once you dismiss the Eclipse welcome tab the empty Eclipse appears.
 - Select *Import project* and *Git -> Projects from Git*
 - Again, if you've got your repo already cloned, then choose existing local repository.
-- If not, then choose *Clone URI* and if you've got the URI above in your clipboard, it'll fill in the dialog box except for your GitHub credentials.  Because this is a GSA account, you won't be able to push anything but can create pull requests.
+- If not, then choose *Clone URI* and if you've got the URI above in your clipboard, it'll fill in the dialog box except for your GitHub credentials.  Because this is a GSA account, you won't be able to push anything but you may create pull requests.
 - Leave all of the defaults and provide your GitHub username and personal access token for your dev box to Eclipse (Egit plugin) and it will offer to store it.  You are best advised to take Eclipse up on that offer, or you'll be forever changing your personal access tokens.
 - If you've done everything right, you'll see some 10-11 branches.  De-select all but `swing` and `swing-gui-devel`.
 - After clicking Next, you'll be offered to choose `swing` as the default branch.  Choose `swing-gui-devel` instead.
@@ -65,8 +72,8 @@ C:\Users\Developer\git\piv-conformance\cardlib>gradlew clean
 Starting a Gradle Daemon (subsequent builds will be faster)
 
 > Configure project :
-target java version: 1.8
-source java version: 1.8
+target java version: 11
+source java version: 11
 Runtime dependencies:
 
 BUILD SUCCESSFUL in 8s
@@ -83,8 +90,8 @@ BUILD SUCCESSFUL in 2s
 C:\Users\Developer\git\piv-conformance\cardlib>gradlew install
 
 > Configure project :
-target java version: 1.8
-source java version: 1.8
+target java version: 11
+source java version: 11
 Runtime dependencies:
 
 > Task :compileJava
