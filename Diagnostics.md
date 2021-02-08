@@ -7,7 +7,7 @@ When you need to understand why a particular test case failed, the first step is
 
 Next, navigate to the **files** subdirectory. Use a text editor to open the log corresponding to the run you want to investigate. Search for the test case number you're interested in. The CCT likely threw an exception while executing that test case.  Most exceptions are accompanied by a specific error that points to the cause of the failure. While the goal is to throw exceptions for all card and data issues, some card and data issues (as well as software issues) can result in system library exceptions such as a Null Pointer Exception when the CCT encounters an unexpected condition. Errors attributed to software should be reported to the FICAM Testing Lab. 
 
-Below is an example of a failed test case 8.2.2.12 in the 85b-swing-log:
+Below is an example of a failed test case 8.2.2.12 in the **debug** log:
 
 ```
 2020-03-05 13:28:16,822 INFO [Thread-3] g.g.p.testProgress [GuiTestListener.java:88] Started 8.2.2.12:1 => oid = 2.16.840.1.101.3.7.2.48.0
@@ -25,7 +25,7 @@ The next step is to extract the contents of the appropriate container and decode
 
 3019d4e739da739ced39ce739da1685899084210cdb9c84210c3e133093030303030303030303410508ab11fbd52403eaf0fe29c127bc36335083230313931313037**3d00**3e820...
 
-Other errors may not be as simple to track down, but the debug is the one file that contains the test cases and the container contents.  If you need to check the APDUs sent to the card, change to the **apdu** directory and locate the corresponding log file for the run.  Note that once a container has been read, it's generally never read again during a particular run. The contents are stored in memory for quicker access and less stress on the card.
+Other errors may not be as simple to track down, but the debug log is the one log that contains the test cases and the container contents.  If you need to check the APDUs sent to the card, change to the **apdu** directory and locate the corresponding log file for the run.  Note that once a container has been read, it's generally never read again during a particular run. The contents are stored in memory for quicker access and less stress on the card.
 
 ## PIV Artifacts
 
