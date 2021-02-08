@@ -1,5 +1,6 @@
 # How to understand the diagnostic logs
 
+# Logs
 When the tool starts, if a **logs** folder doesn't exist, it is immediately created. Beneath **logs**, the **apdu**, **conformancelog**, **file**, and **testlog** folders are created. In each, you'll find timestamped log files corresponding to each test card run.  The timestamps on each file denote the local start and finish times of the first and last test cases in that run.
 
 When you need to understand why a particular test case failed, the first step is to locate the test case in the SP800-85B PIV Data Model Test Guidelines (DRAFT) referred to here as "SP85-B". Some CCT test cases are numbered using more granularity. You can use the CCT test case number to locate the test assertion in SP85-B Oftentimes in SP85-B, multiple assertions are made in a single test case number. The CCT attempts to isolate each assertion by adding a 4th or 5th test numbering level and a separate piece of code (atom) to handle that assertion test. Cross reference the CCT test case number with SP85-B and correlate the appropriate "sub" assertion to understand the nature of the failure.
@@ -24,4 +25,14 @@ The next step is to extract the contents of the appropriate container and decode
 
 3019d4e739da739ced39ce739da1685899084210cdb9c84210c3e133093030303030303030303410508ab11fbd52403eaf0fe29c127bc36335083230313931313037**3d00**3e820...
 
-Other errors may not be as simple to track down, but the 85b-swing-log is the one file that contains the test cases and the container contents.  If you need to check the APDUs sent to the card, change to the **apdu** directory and locate the corresponding log file for the run.  Note that once a container has been read, it's generally never read again during a particular run. The contents are stored in memory for quicker access and less stress on the card.
+Other errors may not be as simple to track down, but the debug is the one file that contains the test cases and the container contents.  If you need to check the APDUs sent to the card, change to the **apdu** directory and locate the corresponding log file for the run.  Note that once a container has been read, it's generally never read again during a particular run. The contents are stored in memory for quicker access and less stress on the card.
+
+## PIV Artifacts
+
+The binary form of each container is logged to the **piv-artifacts** directory. 
+
+## X.509 Artifacts
+X.509 certificates are extracted to the **x509-artifacts** directory from any containers that include X.509 certificates (including the CHUID).
+
+## X.509 Certificate Path Building
+The tool validates each certificate found on the card. A path is build to the appropriate trust anchor, supplying the end entity certificate and a list of expected certificate policy OIDs. The validator extracts the certificates of each successfully built path and writes them to the **x509-certs\identifier** subdirectory. All end-entity, intermediate, and root CA certs are saved to this directory. If a path cannot be built, the EE cert can be found in the **piv-artifacts** directory but the intermediate certs for that path are cannot be extracted.
