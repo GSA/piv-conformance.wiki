@@ -39,12 +39,14 @@ The instructions on this page describe how to open and run the Card Conformance 
 
 The **Reader Status** box displays some identifying information about the card.
 
- 5. In the **Application PIN** box, type the PIN for the card you want to test.
+ 5. In the **Application PIN** box, type the PIN for the card you want to test. Note that the card's application PIN retry counter must be greater than 1 or the tool will refuse to attempt to log into the card.
 
-## Execute test
+## Execute tests
 
 1. Click **Verify PIN and Execute Tests**.
 
-    The CCT begins running the tests specified by the test database. You can follow along with the tests that have passed or failed in the *test tree* in the left pane.
+    The CCT begins running the cases specified in the test database. You can follow along with the tests that have passed or failed in the *test tree* in the left pane.
+
+ &nbsp;![Test tree error](images/test-tree-error.png)
 
 Now you can [view your test results](https://github.com/GSA/piv-conformance/wiki/View-test-results).
