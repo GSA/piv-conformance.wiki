@@ -36,7 +36,16 @@
 - Click the Get from VCS button to start the process of importing the project from GitHub
 - Select the Repository URL option and enter https://github.com/GSA/piv-conformance.git and choose a local directory in which to clone the remote repo.
 - Click the Clone button.
-- After a few moments, 
+- After a few moments, the README.md file is rendered.
+- Select the *Project Files" view from the navigation pane.
+- Beneath the *Project Files* drop down, is a group of folder icons, including cardlib, conformancelib, and tools.
+- Expand the *cardlib* folder and select *build.gradle*.
+- Right-click and select *Import Gradle Project" from the context menu.
+- Repeat for *conformancelib* and *tools\85b-swing-gui*.
+- Because IDEA uses pre-built jar files to view source code, it's necessary to run a build using the command line for the debuggger to properly track source lines.
+- Run ./doit.sh -notest from the command line.
+- After the build completes, IDEA will detect that the .jar file has been updated and will reload all of the project files from disk.
+
 
 ## Eclipse (EGit automagically built-in)
 
