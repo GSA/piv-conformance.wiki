@@ -46,7 +46,7 @@ The **Reader Status** box displays some identifying information about the card.
 
  &nbsp;![Verify PIN and execute tests](images/run-test-button.png)
 
-    The CCT begins running the cases specified in the test database. You can follow along with the tests that have passed or failed in the *test tree* in the left pane.
+  The CCT begins running the cases specified in the test database. You can follow along with the tests that have passed or failed in the *test tree* in the left pane
 
  &nbsp;![Test tree error](images/test-tree-error.png)
 
