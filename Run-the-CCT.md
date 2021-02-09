@@ -1,7 +1,7 @@
 The instructions on this page describe how to open and run the Card Conformance Tool (CCT).
 
 ## Run the wrapper script
-1. Download the latest release of the FIPS 201 Card Conformance Tool file from [GitHub](https://GihHub.com/GSA/piv-conformance), extract it and use your system's File Explorer to navigate to the [**fips201-card-conformance-**YYYYMMDDhhmm**](images/root-directory.png) folder.
+1. Download the latest release of the FIPS 201 Card Conformance Tool file from [GitHub](https://GihHub.com/GSA/piv-conformance), extract it and use your system's File Explorer to navigate to the [fips201-card-conformance-**YYYYMMDDhhmm**](images/root-directory.png) folder.
 
     ![**fips201-card-conformance-**YYYYMMDDhhmm**](images/root-directory.png)
 
