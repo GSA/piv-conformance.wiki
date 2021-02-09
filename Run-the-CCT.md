@@ -1,18 +1,15 @@
 The instructions on this page describe how to open and run the Card Conformance Tool (CCT).
 
 ## Run the wrapper script
-
-1. Downloaded the latest release .zip file from GihHub, extract it and use your system's File Explorer to navigate to the **FIPS-201-Card-Conformance-Tool-YYYYMMDDhhmm** folder.
+1. Download the latest release of the FIPS 201 Card Conformance Tool file from [GitHub](https://GihHub.com/GSA/piv-conformance), extract it and use your system's File Explorer to navigate to the fips201-card-conformance-**YYYYMMDDhhmm** folder.
 2. Double-click the **run.bat** or **run.sh** file depending on whether you're running Windows or a Linux/Unix variant.
-
-    The **FIPS 201 Card Conformance Tool** opens.
+3. The **FIPS 201 Card Conformance Tool** opens.
 
 ## Select a card reader and test database
 
 1. For PIV cards, click the **PIV** button on the application icon bar.  For PIV-I cards, click the Folder icon and select the database of the PIV-I Card Issuer (PCI).  If a database doesn't exist, contact the GSA FICAM Testing lab at fips201ep at gsa dot gov.
 1. In the **Card Reader** drop-down list, select a card reader.
 2. In the **Application PIN** box, type the PIN for the card you want to test.
-
 
 ## Insert card
 
