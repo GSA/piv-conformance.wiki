@@ -12,10 +12,12 @@ The instructions on this page describe how to open and run the Card Conformance 
 ## Select a card reader and test database
 1. For PIV cards, click the **PIV** button on the application icon bar.  For PIV-I cards, click the **PIV-I** button.  
  &nbsp;![Select PIV profile](images/select-piv.png)
-If you are using a different profile, you man select it from the File menu.
-&nbsp;![File menu](images/file-menu.png)
+
+ If you are using a different profile, you man select it from the File menu.
+
+ &nbsp;![File menu](images/file-menu.png)
   ---
-&nbsp;![File selection dialog](images/file-selection-dialog.png)
+ &nbsp;![File selection dialog](images/file-selection-dialog.png)
 
   The test tree in the left-hand pane is populated with the test cases associated with the PIV validation profile.
 
