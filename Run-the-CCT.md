@@ -1,6 +1,6 @@
 <link rel="stylesheet" type="text/css" media="all" href="css/test.css" />
 
-## Run the wrapper script
+## Running the Card Conformance Tool
 
 Download the latest release of the FIPS 201 Card Conformance Tool file from [GitHub](https://GihHub.com/GSA/piv-conformance/releases), extract it and use your system's File Explorer to navigate to the **fips201-card-conformance-tool-*Release*-*YYYYMMDDhhmm*** folder.
 
