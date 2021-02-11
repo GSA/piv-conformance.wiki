@@ -45,4 +45,4 @@
 
 <img src="images/test-tree-error.png" style="padding-left: 50px;"/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Now you can [view your test results](https://github.com/GSA/piv-conformance/wiki/View-test-results).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Now you can [view your test results](https://github.com/GSA/piv-conformance/wiki/Test-results).
