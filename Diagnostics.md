@@ -171,8 +171,6 @@ org.opentest4j.AssertionFailedError: expected: not <null>
 
 Reading the test case from SP 800-85B, we see that the object of this test so ensure that every hash specified in the security object's data group table matches the hash of the bytes in the container. We also see that the Cardholder Iris Images container can't be read. It's either missing or malformed. 
 
-The next step is to extract the contents of the appropriate container and decode the TLVs. It can be seen that a 0x3d tag with a length of zero exists in the CHUID container here:
-
 Other errors may not be as simple to track down, but the debug log is the one log that contains the test case failures and some preliminary information to steer you to the right logs and artifacts.  
 
 ## Container logs
