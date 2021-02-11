@@ -1,6 +1,6 @@
 ## Before you begin
 
-The steps on this page describe how to verify the authenticity of your copy of the Card Conformance Tool (CCT). Download the latest release by selecting the *Latest release* .zip file link at [https://github.com/GSA/piv-conformance/releases](https://github.com/GSA/piv-conformance/releases).  Note that the release comment includes the SHA-256 hash of the zip file.  When you run any of the commands described below, the expected SHA256 sum should match the SHA-256 hash in the release comment.
+The steps on this page describe how to verify the authenticity of the downloaded copy of the Card Conformance Tool (CCT). Download the latest release by selecting the *Latest release* .zip file link at [https://github.com/GSA/piv-conformance/releases](https://github.com/GSA/piv-conformance/releases).  Note that the release comment includes the SHA-256 hash of the zip file.  When you run any of the commands described below, the expected SHA256 sum should match the SHA-256 hash in the release comment.
 
 For the following procedures, replace any instance of **[PathToJarFile]** with the file path to your copy of the CCT, omitting the brackets. If the file path to your copy of the CCT contains spaces, you must enclose [PathToJarFile] with quotation marks ("), for instance "C:\Program Files\CCT\".  The distribution .zip file name includes a timestamp of the year, month, day, hour, and minute that the file was built, denoted by **[YYYYMMDDhhmm]**.
 
