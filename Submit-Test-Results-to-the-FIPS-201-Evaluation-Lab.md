@@ -14,3 +14,8 @@ If running the Card Conformance Tool as part of the annual requirement to underg
 <br>
 
 **Note:** * collecting all accompanying Card Conformance Tool Log files is most easily achieved by zipping the fips201-card-conformance-tool-[Release-Version]-[Release-Date] directory
+
+
+
+<video src="https://github.com/GSA/piv-conformance/blob/master/docs/Card_Test_Submission.mp4" width="320" height="200" controls preload></video>
+
