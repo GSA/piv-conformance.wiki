@@ -12,6 +12,7 @@
 * [Verifying the download](https://github.com/GSA/piv-conformance/wiki/Verifying-the-Download)
 * [Running the CCT](https://github.com/GSA/piv-conformance/wiki/Running-the-CCT)
 * [Viewing test results](https://github.com/GSA/piv-conformance/wiki/Test-results)
+* [Submit test results](https://github.com/GSA/piv-conformance/wiki/Submit-Test-Results-to-the-FIPS-201-Evaluation-Lab)
 * [Diagnostics](https://github.com/GSA/piv-conformance/wiki/Diagnostics)
 
 ### [Reference](https://github.com/GSA/piv-conformance/wiki/Reference)
