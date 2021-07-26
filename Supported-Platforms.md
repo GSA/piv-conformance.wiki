@@ -6,7 +6,7 @@ The Card Conformance Tool (CCT) has been tested in the following environments:
         * Windows 10
         * Ubuntu 16.04, Ubunto 18.04
         * CentOS 7.4 or higher
-    * Java Development Kit (JDK) 11.0.9 (Java 11) or later
+    * Java Development Kit (JDK) [11](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) or [later](https://www.oracle.com/java/technologies/javase-downloads.html)
 
     **Note:** some dependencies used by the CCT will require an appropriate C++ compiler if you want to change the native code. Pre-built native components are available for the platforms listed above.
 * Hardware requirements
