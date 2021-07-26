@@ -7,7 +7,7 @@ If running the Card Conformance Tool as part of the annual requirement to underg
      - x509-artifacts (directory)
      - x509-certs (directory)
      - the test database used for the evaluation (e.g., PIV_Production_Cards.db)
-3. the card's Answer-to-Rest value (presented on the home screen of the Card Conformance Tool 
+3. the card's Answer-to-Rest value (presented within the "Reader Status" text box, e.g., 3bd6970081b1fe451f078031c1521118f9) 
 4. use the [Certificate Profile Conformance Tool](https://cpct.app.cloud.gov/) (web application) to generate a report (PDF or XLSX) for each certificate found on the card.
 5. high-resolution card photos (front and back).
 
